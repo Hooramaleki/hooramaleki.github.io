@@ -131,7 +131,7 @@ footer{
 /* media query to check for tablet screens 800px or smaller  */
 @media (max-width: 800px){
   body{
-    background-color: #751717;
+    background-color: #ffffff;
   }
 
   header{
@@ -161,7 +161,7 @@ footer{
 @media (max-width: 600px){
 
   body{
-    background-color: yellowgreen;
+    background-color: rgb(255, 255, 255);
   }
 
   header{
